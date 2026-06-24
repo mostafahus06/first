@@ -1,0 +1,6 @@
+#!/bin/bash
+$ git init
+echo "the current time machine is"
+date
+echo "available RAM is"
+free -m
